@@ -5,3 +5,4 @@ Uma linha por post preparado. As tarefas agendadas leem este arquivo para não r
 | Data prevista | Pilar | Tema | Arquivo | Buffer (id) | Situação |
 |---|---|---|---|---|---|
 | 2026-12-08 | Serviços da G3 | Quem somos: 4 áreas de atuação | posts/2026-12/2026-12-08-g3-quem-somos.png | 6b16ff30f3b7fae7f462c412 | excluído (já publicado manualmente no Instagram) |
+| 2026-12-09 | Dashaps | Reel: novidades da versão 5.1.2.0 | reels/2026-12/2026-12-09-dashaps-atualizacao-5.1.2.0.mp4 | 6b170108989ff7ff3c15d5b2 | rascunho |
