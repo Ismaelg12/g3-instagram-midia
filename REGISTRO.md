@@ -1,0 +1,7 @@
+# Registro de posts — Instagram G3 Assessoria (@assessoriatecnicag3)
+
+Uma linha por post preparado. As tarefas agendadas leem este arquivo para não repetir tema e acrescentam o post novo no fim.
+
+| Data prevista | Pilar | Tema | Arquivo | Buffer (id) | Situação |
+|---|---|---|---|---|---|
+| 2026-12-08 | Serviços da G3 | Quem somos: 4 áreas de atuação | posts/2026-12/2026-12-08-g3-quem-somos.png | 6b16ff30f3b7fae7f462c412 | rascunho (teste) |
