@@ -9,3 +9,4 @@ Uma linha por post preparado. As tarefas agendadas leem este arquivo para não r
 | 2026-12-11 | Dicas de indicadores da APS | C5 hipertensão: as 4 boas práticas (A–D) | posts/2026-12/2026-12-11-c5-hipertensao-boas-praticas.png | 6b188957b45aa8603c10add4 | publicado (09/12) |
 | 2026-12-14 | Datas da saúde e prazos | Dezembro Vermelho: testagem como rotina de cuidado na UBS (paleta clara) | posts/2026-12/2026-12-14-dezembro-vermelho-testagem.png | 6b1b2c681f13833596b64532 | publicado (11/12) |
 | 2026-12-16 | Serviços da G3 | Prazos do planejamento do SUS em 2027: RDQA e RAG (paleta índigo e coral) | posts/2026-12/2026-12-16-prazos-planejamento-2027.png | 6b1f21935764005428a60f57 | publicado (14/12) |
+| 2026-12-16 | e-SUS PEC na nuvem | Reel: servidor local x PEC na nuvem — hospedagem, backup, atualizações e suporte (paleta nascer do sol) | reels/2026-12/2026-12-16-pec-na-nuvem.mp4 | 6b21c538cb7ccd93779c7a47 | rascunho |
