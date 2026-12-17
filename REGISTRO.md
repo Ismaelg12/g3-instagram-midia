@@ -10,3 +10,4 @@ Uma linha por post preparado. As tarefas agendadas leem este arquivo para não r
 | 2026-12-14 | Datas da saúde e prazos | Dezembro Vermelho: testagem como rotina de cuidado na UBS (paleta clara) | posts/2026-12/2026-12-14-dezembro-vermelho-testagem.png | 6b1b2c681f13833596b64532 | publicado (11/12) |
 | 2026-12-16 | Serviços da G3 | Prazos do planejamento do SUS em 2027: RDQA e RAG (paleta índigo e coral) | posts/2026-12/2026-12-16-prazos-planejamento-2027.png | 6b1f21935764005428a60f57 | publicado (14/12) |
 | 2026-12-16 | e-SUS PEC na nuvem | Reel: servidor local x PEC na nuvem — hospedagem, backup, atualizações e suporte (paleta nascer do sol) | reels/2026-12/2026-12-16-pec-na-nuvem.mp4 | 6b21c538cb7ccd93779c7a47 | rascunho |
+| 2026-12-18 | Dashaps | Busca ativa: quem está faltando, por equipe e microárea (paleta escura da marca) | posts/2026-12/2026-12-18-dashaps-busca-ativa.png | 6b246777fe56bf747cd01aac | rascunho |
